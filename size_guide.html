@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIKEJ Size Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc; /* Light gray background */
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <div class="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8">
+
+        <!-- Header -->
+        <header class="w-full max-w-4xl text-center py-6 sm:py-8 mb-8 rounded-xl bg-white shadow-lg">
+            <h1 class="text-5xl sm:text-6xl font-extrabold text-gray-900 tracking-tight">MIKEJ</h1>
+            <p class="mt-2 text-xl sm:text-2xl text-gray-500 font-medium">Official Size Guide</p>
+        </header>
+
+        <!-- Main Content Container -->
+        <main class="w-full max-w-4xl bg-white p-6 sm:p-10 rounded-xl shadow-lg">
+            
+            <section class="text-center mb-8">
+                <p class="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
+                    To ensure the perfect fit, please refer to our detailed size chart below. Measurements are provided in both inches and centimeters.
+                </p>
+            </section>
+
+            <!-- Unit Toggle Button -->
+            <div class="flex justify-center mb-8">
+                <button id="unit-toggle" class="px-6 py-3 bg-gray-900 text-white rounded-full font-semibold shadow-lg hover:bg-gray-700 transition-colors duration-300">
+                    Switch to CM
+                </button>
+            </div>
+
+            <!-- Size Guide Table -->
+            <div class="overflow-x-auto rounded-lg shadow-inner">
+                <table id="size-table" class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Size</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Bust</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Waist</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Hips</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <!-- Table rows will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Measuring Tips Section -->
+            <section class="mt-12 text-gray-600">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4 text-center">How to Measure</h3>
+                <div class="grid md:grid-cols-3 gap-6 text-center">
+                    <div class="flex flex-col items-center">
+                        <svg class="h-12 w-12 text-gray-500 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-3-3v6m-9 1-2 2v2a1 1 0 001 1h16a1 1 0 001-1v-2l-2-2m-9 1l-2-2v-2l2-2m-3-3l1.5-1.5M12 11V3m0 8l2-2"/>
+                        </svg>
+                        <p class="font-semibold text-gray-900">Bust</p>
+                        <p class="text-sm">Measure around the fullest part of your bust.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg class="h-12 w-12 text-gray-500 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21v-8m0 0a1 1 0 01-1-1V3a1 1 0 011-1h0a1 1 0 011 1v8a1 1 0 01-1 1z"/>
+                        </svg>
+                        <p class="font-semibold text-gray-900">Waist</p>
+                        <p class="text-sm">Measure around the narrowest part of your waist.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg class="h-12 w-12 text-gray-500 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21v-8m0 0a1 1 0 01-1-1V3a1 1 0 011-1h0a1 1 0 011 1v8a1 1 0 01-1 1zM9 13h6m-3-3v6"/>
+                        </svg>
+                        <p class="font-semibold text-gray-900">Hips</p>
+                        <p class="text-sm">Measure around the widest part of your hips.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="mt-8 text-center text-gray-500 text-sm">
+            <p>&copy; 2025 MIKEJ. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sizeData = {
+                inches: [
+                    { size: 'S', bust: '34-35', waist: '26-27', hips: '36-37' },
+                    { size: 'M', bust: '36-37', waist: '28-29', hips: '38-39' },
+                    { size: 'L', bust: '38-40', waist: '30-32', hips: '40-42' },
+                    { size: 'XL', bust: '41-43', waist: '33-35', hips: '43-45' }
+                ],
+                cm: [
+                    { size: 'S', bust: '86-89', waist: '66-69', hips: '91-94' },
+                    { size: 'M', bust: '91-94', waist: '71-74', hips: '97-99' },
+                    { size: 'L', bust: '97-102', waist: '76-81', hips: '102-107' },
+                    { size: 'XL', bust: '104-109', waist: '84-89', hips: '109-114' }
+                ]
+            };
+
+            const tableBody = document.querySelector('#size-table tbody');
+            const unitToggleBtn = document.getElementById('unit-toggle');
+            let isCm = false;
+
+            // Function to render the table
+            function renderTable() {
+                const data = isCm ? sizeData.cm : sizeData.inches;
+                tableBody.innerHTML = ''; // Clear existing rows
+                data.forEach(row => {
+                    const tr = document.createElement('tr');
+                    tr.classList.add('hover:bg-gray-100', 'transition-colors', 'duration-200');
+                    tr.innerHTML = `
+                        <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${row.size}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">${row.bust}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">${row.waist}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">${row.hips}</td>
+                    `;
+                    tableBody.appendChild(tr);
+                });
+            }
+
+            // Initial render
+            renderTable();
+
+            // Toggle button event listener
+            unitToggleBtn.addEventListener('click', () => {
+                isCm = !isCm;
+                unitToggleBtn.textContent = isCm ? 'Switch to IN' : 'Switch to CM';
+                renderTable();
+            });
+        });
+    </script>
+</body>
+</html>
