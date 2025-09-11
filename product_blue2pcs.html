@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mikej - IVORY HERITAGE SUIT</title>
+    <title>Mikej - BLUE HORIZON TWO-PIECE</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -170,7 +170,6 @@
         </section>
     </div>
 
-
     <!-- Product Details Section -->
     <div class="container mx-auto px-4 py-8 md:py-16">
         <div class="flex flex-col md:flex-row gap-8 lg:gap-12">
@@ -178,14 +177,14 @@
             <div class="flex flex-col md:flex-row gap-4 w-full md:w-1/2">
                 <div class="order-1 md:order-2 flex-grow">
                     <!-- Placeholder image for the main product -->
-                    <img src="blue-2pcs.jpg" alt="IVORY HERITAGE SUIT" class="w-full h-auto rounded-xl shadow-lg">
+                    <img src="blue-2pcs.jpg" alt="BLUE HORIZON TWO-PIECE" class="w-full h-auto rounded-xl shadow-lg">
                 </div>
             </div>
 
             <!-- Product Info -->
             <div class="w-full md:w-1/2 p-4">
                 <div class="text-sm breadcrumbs text-gray-500 mb-2">
-                    <a href="#" class="hover:underline">Home</a> &rsaquo; <a href="#" class="hover:underline">For Man</a> &rsaquo; <a href="#" class="hover:underline">Suits</a>
+                    <a href="index.html" class="hover:underline">Home</a> &rsaquo; <a href="Essentials.html" class="hover:underline">For Men</a> &rsaquo; <a href="Suits.html" class="hover:underline">Suits</a>
                 </div>
                 <h1 class="text-4xl font-bold mb-2">BLUE HORIZON TWO-PIECE</h1>
                 <p class="text-2xl font-semibold text-gray-800 mb-4">₦150,000.00</p>
@@ -197,7 +196,7 @@
                     <svg class="w-5 h-5 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.649-.921 1.948 0l1.248 3.843a1 1 0 00.95.69h4.043c.969 0 1.371 1.24.588 1.81l-3.267 2.374a1 1 0 00-.363 1.118l1.247 3.843c.3.921-.755 1.688-1.54 1.118l-3.267-2.374a1 1 0 00-1.176 0l-3.267 2.374c-.784.57-1.84-.197-1.54-1.118l1.247-3.843a1 1 0 00-.363-1.118L2.986 9.27c-.783-.57-.381-1.81.588-1.81h4.043a1 1 0 00.95-.69l1.248-3.843z"></path></svg>
                 </div>
                 <p class="text-gray-600 mb-6">
-                    Channeling retro-cool vibes straight from the early 1960s, this matching set is crafted from high-quality cotton 
+                   Channeling retro-cool vibes straight from the early 1960s, this matching set is crafted from high-quality cotton 
                     that offers both comfort and durability. The short-sleeve, collared shirt features a structured cut, while the relaxed,
                     straight-leg trousers provide a timeless silhouette perfect for modern living. Whether you're headed to a daytime garden
                     party or a casual evening out, this outfit exudes effortless vintage flair with a contemporary twist.
@@ -315,7 +314,6 @@
 
             <div class="flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
                 <p>&copy; MIKEJ 2025. All rights reserved.</p>
-                
             </div>
         </div>
     </footer>
@@ -328,6 +326,9 @@
         const searchBtn = document.getElementById('search-icon-btn');
         const searchOverlay = document.getElementById('search-overlay');
         const closeSearchBtn = document.getElementById('close-search-btn');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const closeMobileMenuBtn = document.getElementById('close-mobile-menu-btn');
 
         // Handle size selection
         sizeButtons.forEach(button => {
@@ -361,7 +362,15 @@
             searchOverlay.classList.remove('active');
         });
 
+        // Toggle mobile menu overlay
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenuOverlay.classList.add('active');
+        });
+
+        closeMobileMenuBtn.addEventListener('click', () => {
+            mobileMenuOverlay.classList.remove('active');
+        });
+
     </script>
 </body>
 </html>
-
