@@ -1,4 +1,4 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -24,13 +24,37 @@
     </style>
 </head>
 <body class="bg-gray-50">
+    <!-- Header with responsive navigation -->
     <header class="bg-white shadow-sm sticky top-0 z-50">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-            <nav class="flex-1 hidden md:flex items-center space-x-6 lg:space-x-8">
+            <!-- Website Logo/Title -->
+            <a href="index.html" class="text-xl font-bold text-gray-900">MIKEJ</a>
+
+            <!-- Desktop Navigation Menu -->
+            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8">
                 <a href="index.html" class="text-gray-900 font-semibold text-sm hover:underline">HOME</a>
                 <a href="Suits.html" class="text-gray-900 font-semibold text-sm hover:underline">SUITS</a>
                 <a href="Essentials.html" class="text-gray-900 font-semibold text-sm hover:underline">ESSENTIALS</a>
                 <a href="#" class="text-gray-900 font-semibold text-sm hover:underline">STORIES</a>
+            </nav>
+
+            <!-- Mobile menu button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-gray-900 hover:text-gray-700 focus:outline-none">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-16 6h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu container, hidden by default -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 py-2 border-t border-gray-200">
+            <nav class="flex flex-col space-y-2">
+                <a href="index.html" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">HOME</a>
+                <a href="Suits.html" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">SUITS</a>
+                <a href="Essentials.html" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">ESSENTIALS</a>
+                <a href="#" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">STORIES</a>
             </nav>
         </div>
     </header>
@@ -141,7 +165,7 @@
             const message = document.getElementById('message').value;
 
             // Define the phone number for the WhatsApp link
-            const phoneNumber = 'http://wa.me/2348065300165'; // No spaces or symbols
+            const phoneNumber = '2348065300165'; // No spaces or symbols
 
             // Construct the message
             const prefilledMessage = `Hello Mikej, I am writing to you from your website.
@@ -157,6 +181,14 @@ Message: ${message}`;
 
             // Open the URL in a new tab
             window.open(whatsappURL, '_blank');
+        });
+
+        // JavaScript for the mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
         });
     </script>
 </body>
