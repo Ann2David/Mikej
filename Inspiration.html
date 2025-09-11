@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIKEJ - Our Story</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            background-color: #f7f7f7;
+        }
+        .text-gray-900 {
+            color: #1a1a1a;
+        }
+        .bg-black {
+            background-color: #000;
+        }
+        .text-white {
+            color: #fff;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header with responsive navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <!-- Website Logo/Title -->
+            <a href="index.html" class="text-xl font-bold text-gray-900">MIKEJ</a>
+
+            <!-- Desktop Navigation Menu -->
+            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8">
+                <a href="index.html" class="text-gray-900 font-semibold text-sm hover:underline">HOME</a>
+                <a href="Suits.html" class="text-gray-900 font-semibold text-sm hover:underline">SUITS</a>
+                <a href="Essentials.html" class="text-gray-900 font-semibold text-sm hover:underline">ESSENTIALS</a>
+                <a href="Inspiration.html" class="text-gray-900 font-semibold text-sm hover:underline">INSPIRATIONS</a>
+            </nav>
+
+            <!-- Mobile menu button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-gray-900 hover:text-gray-700 focus:outline-none">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-16 6h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu container, hidden by default -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 py-2 border-t border-gray-200">
+            <nav class="flex flex-col space-y-2">
+                <a href="index.html" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">HOME</a>
+                <a href="Suits.html" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">SUITS</a>
+                <a href="Essentials.html" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">ESSENTIALS</a>
+                <a href="Inspiration.html" class="block py-2 text-gray-900 font-semibold hover:bg-gray-100 rounded">INSPIRATIONS</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex flex-col md:flex-row items-center mb-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-center w-full">OUR STORY</h1>
+        </div>
+        
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center bg-white p-8 rounded-lg shadow-lg gap-8">
+            <!-- Left side with the text -->
+            <div class="w-full md:w-1/2">
+                <!-- Content display area -->
+                <div id="inspiration-content" class="text-gray-700 text-lg leading-relaxed space-y-4">
+                    <p>Have you ever wondered how to introduce yourself without saying a word, but yet your style could make a statement and tell a story of class, well that’s the idea behind MIKEJ Wardrobe. I have always loved fashion and always wanted to evoke thoughts with my pieces without making a statement. That’s how MIKEJ came about, A Luxurious brand that is not just about clothing, it’s about confidence and presence. The little details to make you unforgettable. The aim of this brand is to create stylish sophisticated clothing, accessories and grooming products, all made from premium materials. The exceptional craftsmanship for someone who values quality and comfort, this is why MIKEJ brand designs are for every modern man out there, who values quality and comfort and timeless elegance and relating to our brand goals.</p>
+                    <p>This is where the idea of 1962 collections came about. This is a collection that is a tribute to timeless masculinity, a collection that blends Vintage and classic style to create a modernized look for today’s men. For me this collection is personal, because I have always loved vintage and classic fashion and the idea behind the collection is to merge, redefine class and culture creating a modernized look. 1962 isn’t just about wearing clothes, it’s about carrying history with a fresh sophisticated edge. So to the men who appreciate details, elegance and a timeless appeal, then this collection is for you. Now the question is what does class and vintage style mean to you. Do you love the elegant simplicity of classic style or history appeal of vintage fashion or do you see yourself embracing the fusion of both.</p>
+                </div>
+            </div>
+
+            <!-- Right side with the images -->
+            <div class="w-full md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <img src="STORY .jpeg" alt="Placeholder image 1" class="rounded-lg w-full h-auto object-cover">
+                <img src="2STORY.jpg" alt="Placeholder image 2" class="rounded-lg w-full h-auto object-cover">
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 mt-12">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
+                <!-- MIKEJ Info -->
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold mb-2">MIKEJ</h3>
+                    <p>Chigbomikej@gmail.com</p>
+                    <p>+234 806 530 0165</p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="https://www.facebook.com/share/1BFvHrhZep/?mibextid=wwXIfr" class="hover:text-gray-300 transition-colors" aria-label="Facebook">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M22.5 12c0-5.72-4.63-10.35-10.35-10.35S1.8 6.28 1.8 12c0 5.1 3.73 9.32 8.56 10.27V15.4h-2.9v-3.4h2.9V9.7c0-2.88 1.76-4.46 4.33-4.46 1.23 0 2.29.22 2.6.31v2.96h-1.74c-1.37 0-1.63.65-1.63 1.6V12h3.25l-.52 3.4h-2.73v6.87C18.77 21.32 22.5 17.1 22.5 12z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/mikejwardrobe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="hover:text-gray-300 transition-colors" aria-label="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2.163c3.204 0 3.583.014 4.85.07c1.332.062 2.052.26 2.672.502a4.4 4.4 0 0 1 1.62.96c.64.64.962 1.298 1.127 1.954.242.62.44 1.34.502 2.672.056 1.267.07 1.646.07 4.85s-.014 3.583-.07 4.85c-.062 1.332-.26 2.052-.502 2.672a4.4 4.4 0 0 1-.96 1.62c-.64.64-1.298.962-1.954 1.127-.62.242-1.34.44-2.672.502-1.267.056-1.646.07-4.85.07s-3.583-.014-4.85-.07c-1.332-.062-2.052-.26-2.672-.502a4.4 4.4 0 0 1-1.62-.96c-.64-.64-.962-1.298-1.127-1.954-.242-.62-.44-1.34-.502-2.672-.056-1.267-.07-1.646-.07-4.85s.014-3.583.07-4.85c.062-1.332.26-2.052.502-2.672a4.4 4.4 0 0 1 .96-1.62c.64-.64 1.298-.962 1.954-1.127.62-.242 1.34-.44 2.672-.502 1.267-.056 1.646-.07 4.85-.07zm0-2.163c-3.259 0-3.667.014-4.945.072-1.332.062-2.288.258-3.085.568-.82.31-1.488.74-2.164 1.417-1.678 1.678-2.112 3.5-2.112 7.025v.001c0 3.525.434 5.347 2.112 7.025.676.677 1.344 1.107 2.164 1.417.797.31 1.753.506 3.085.568 1.278.058 1.686.072 4.945.072s3.667-.014 4.945-.072c1.332-.062 2.288-.258 3.085-.568.82-.31 1.488-.74 2.164-1.417 1.678-1.678 2.112-3.5 2.112-7.025v-.001c0-3.525-.434-5.347-2.112-7.025-.676-.677-1.344-1.107-2.164-1.417-.797-.31-1.753-.506-3.085-.568-1.278-.058-1.686-.072-4.945-.072zM12 7.737c-2.355 0-4.263 1.908-4.263 4.263s1.908 4.263 4.263 4.263 4.263-1.908 4.263-4.263-1.908-4.263-4.263-4.263zm0 6.915c-1.468 0-2.652-1.184-2.652-2.652 0-1.468 1.184-2.652 2.652-2.652s2.652 1.184 2.652 2.652c0 1.468-1.184 2.652-2.652 2.652zm3.178-6.938c-.57 0-1.031.462-1.031 1.03s.462 1.03 1.031 1.03c.57 0 1.03-.462 1.03-1.03s-.46-1.03-1.03-1.03z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="text-sm mt-4">Yes, we ship Nation wide.</p>
+                </div>
+
+                <!-- Shop Links -->
+                <div>
+                    <h3 class="font-semibold mb-3 text-lg">SHOP</h3>
+                    <ul class="space-y-2">
+                        <li><a href="shop.html" class="hover:underline">Shop</a></li>
+                        <li><a href="Newarrivals.html" class="hover:underline">New arrivals</a></li>
+                        <li><a href="#" class="hover:underline">Sales</a></li>
+                        <li><a href="#" class="hover:underline">Wishlist</a></li>
+                    </ul>
+                </div>
+
+                <!-- Help Links -->
+                <div>
+                    <h3 class="font-semibold mb-3 text-lg">HELP</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:underline">Shipping</a></li>
+                        <li><a href="#" class="hover:underline">Returns</a></li>
+                        <li><a href="#" class="hover:underline">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- About Links -->
+                <div>
+                    <h3 class="font-semibold mb-3 text-lg">ABOUT</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="hover:underline">Discover us</a></li>
+                        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="border-gray-700 my-8">
+
+            <div class="flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+                <p>&copy; MIKEJ 2025. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for the mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
