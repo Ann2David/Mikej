@@ -82,6 +82,23 @@
             font-weight: 600;
             margin-bottom: 0.5rem;
         }
+
+        /* Mobile menu overlay styles */
+        .mobile-menu-container {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            z-index: 40;
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .mobile-menu-container.active {
+            transform: translateX(0);
+        }
     </style>
 </head>
 <body class="overflow-x-hidden">
@@ -99,6 +116,12 @@
         </div>
         <!-- Right aligned: Search and Icons -->
         <div class="flex items-center space-x-4">
+            <!-- Hamburger menu icon for mobile -->
+            <button id="mobile-menu-btn" class="lg:hidden text-gray-700 hover:text-black transition duration-300">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
             <button id="search-icon-btn" class="text-gray-700 hover:text-black transition duration-300">
                 <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -106,8 +129,23 @@
             </button>
         </div>
     </nav>
-
     
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay" class="mobile-menu-container flex flex-col items-center justify-center p-8">
+        <button id="close-mobile-menu-btn" class="absolute top-8 right-8 text-black hover:text-gray-600 transition-colors duration-200">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+        <div class="flex flex-col items-center space-y-6 text-xl text-black">
+            <a href="index.html" class="font-extrabold text-2xl tracking-widest text-black mb-4">MIKEJ</a>
+            <a href="Suits.html" class="hover:text-gray-600 transition duration-300">SUITS</a>
+            <a href="Essentials.html" class="hover:text-gray-600 transition duration-300">ESSENTIALS</a>
+            <a href="#" class="hover:text-gray-600 transition duration-300">STORIES</a>
+            <a href="#" class="hover:text-gray-600 transition duration-300">NEW ARRIVALS</a>
+        </div>
+    </div>
+
     <!-- Search Overlay -->
     <div id="search-overlay" class="search-container">
         <button id="close-search-btn" class="absolute top-8 right-8 text-white hover:text-gray-300 transition-colors duration-200">
@@ -126,12 +164,12 @@
             <h2 class="text-white font-semibold mb-2">TRENDING</h2>
             <div class="flex flex-wrap gap-2">
                 <a href="Suits.html" class="trending-tag bg-gray-700 text-white rounded-full px-3 py-1 text-sm hover:bg-gray-600 transition-colors">Suits</a>
-                <a href="product.html" class="trending-tag bg-gray-700 text-white rounded-full px-3 py-1 text-sm hover:bg-gray-600 transition-colors">Two-Piece</a>
+                <a href="product_turk.html" class="trending-tag bg-gray-700 text-white rounded-full px-3 py-1 text-sm hover:bg-gray-600 transition-colors">Two-Piece</a>
                 <a href="Essentials.html" class="trending-tag bg-gray-700 text-white rounded-full px-3 py-1 text-sm hover:bg-gray-600 transition-colors">shoes</a>
-
             </div>
         </section>
     </div>
+
 
     <!-- Product Details Section -->
     <div class="container mx-auto px-4 py-8 md:py-16">
